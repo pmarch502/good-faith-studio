@@ -1,16 +1,16 @@
 {
   "page": "https://pmarch502.github.io/good-faith-studio/worship-assist/",
   "macos": {
-    "version": "2.2.0",
+    "version": "2.3.0",
     "url": "https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.dmg"
   },
   "windows": {
-    "version": "2.2.0",
+    "version": "2.3.0",
     "url": "https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist-Setup.exe"
   },
   "android": {
-    "version": "2.2.0",
+    "version": "2.3.0",
     "url": "https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.apk"
   },
-  "notes": "• New: the Planner, a third tool for making the worship team's schedule. Enter the team, their roles, the Sundays they can't serve and what a service needs, then build each month by hand or with Auto-fill.\n• Auto-fill shares the Sundays fairly: everyone gets one before anyone gets a second. It looks back at the months before, prefers the roles people usually do, and keeps people who serve together on the same Sundays. Every slot says why its person is there.\n• Standing rules such as \"1st and 3rd Sundays only\", weeks that practise on Sunday morning, and who leads a song each week.\n• In a pinch, anyone can be put in any slot. It shows in amber so it isn't lost sight of.\n• Share a month as a one-page PDF of the grid, as text, or copy one person's dates to send to them.\n• Team members with the library link see the whole month, and their own Sundays on a Me tab."
+  "notes": "• New: advanced arrangements. Put pieces of a song in any order, starting and ending on any beat, with repeats, and hear every join before you save. Arrangement menu → New Advanced Arrangement…\n• Pick an advanced arrangement and it plays right in the song's tab. Switch back to the original or a simple arrangement at any time.\n• No more dropouts: arrangement skips, the loop going round, cuts inside a mashup and the change from one song to the next now blend smoothly.\n• The guide calls the right section at every jump, even when the music jumps around, in advanced arrangements and mashups alike.\n• Mashups open faster, line every track up, and play their MIDI parts.\n• With a loop on, clicking after the loop now plays on from where you clicked."
 }

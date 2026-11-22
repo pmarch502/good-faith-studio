@@ -3,18 +3,18 @@
   <channel>
     <title>Worship Assist</title>
     <item>
-      <title>Version 2.2.0</title>
-      <pubDate>Tue, 17 Nov 2026 15:27:18 GMT</pubDate>
-      <sparkle:version>21</sparkle:version>
-      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <title>Version 2.3.0</title>
+      <pubDate>Sun, 22 Nov 2026 19:07:14 GMT</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>• New: the Planner, a third tool for making the worship team&#x27;s schedule. Enter the team, their roles, the Sundays they can&#x27;t serve and what a service needs, then build each month by hand or with Auto-fill.
-• Auto-fill shares the Sundays fairly: everyone gets one before anyone gets a second. It looks back at the months before, prefers the roles people usually do, and keeps people who serve together on the same Sundays. Every slot says why its person is there.
-• Standing rules such as &quot;1st and 3rd Sundays only&quot;, weeks that practise on Sunday morning, and who leads a song each week.
-• In a pinch, anyone can be put in any slot. It shows in amber so it isn&#x27;t lost sight of.
-• Share a month as a one-page PDF of the grid, as text, or copy one person&#x27;s dates to send to them.
-• Team members with the library link see the whole month, and their own Sundays on a Me tab.</p>]]></description>
-      <enclosure url="https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.dmg" type="application/octet-stream" sparkle:edSignature="AzXEH3DQ8OrGYCOTNcIZTDL8WZIAupo9fMxIZN+bgCZNEQoSkiwd3rLok5c3Nx/HcHsHEHCxA0jZUHKJiUWPDg==" length="44104448" />
+      <description><![CDATA[<p>• New: advanced arrangements. Put pieces of a song in any order, starting and ending on any beat, with repeats, and hear every join before you save. Arrangement menu → New Advanced Arrangement…
+• Pick an advanced arrangement and it plays right in the song&#x27;s tab. Switch back to the original or a simple arrangement at any time.
+• No more dropouts: arrangement skips, the loop going round, cuts inside a mashup and the change from one song to the next now blend smoothly.
+• The guide calls the right section at every jump, even when the music jumps around, in advanced arrangements and mashups alike.
+• Mashups open faster, line every track up, and play their MIDI parts.
+• With a loop on, clicking after the loop now plays on from where you clicked.</p>]]></description>
+      <enclosure url="https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.dmg" type="application/octet-stream" sparkle:edSignature="rhoPEunKFfOOpLpSl9UHeNaVhLOF+CXYsT40sP4WJ+vSCYzB7DvFtySdi1Ysx5OkxxryqihRbVN0Ji5YiaN5CA==" length="44262153" />
     </item>
   </channel>
 </rss>
