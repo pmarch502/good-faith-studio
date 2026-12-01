@@ -1,16 +1,16 @@
 {
   "page": "https://pmarch502.github.io/good-faith-studio/worship-assist/",
   "macos": {
-    "version": "2.3.0",
+    "version": "3.0.0",
     "url": "https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.dmg"
   },
   "windows": {
-    "version": "2.3.0",
+    "version": "3.0.0",
     "url": "https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist-Setup.exe"
   },
   "android": {
-    "version": "2.3.0",
+    "version": "3.0.0",
     "url": "https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.apk"
   },
-  "notes": "• New: advanced arrangements. Put pieces of a song in any order, starting and ending on any beat, with repeats, and hear every join before you save. Arrangement menu → New Advanced Arrangement…\n• Pick an advanced arrangement and it plays right in the song's tab. Switch back to the original or a simple arrangement at any time.\n• No more dropouts: arrangement skips, the loop going round, cuts inside a mashup and the change from one song to the next now blend smoothly.\n• The guide calls the right section at every jump, even when the music jumps around, in advanced arrangements and mashups alike.\n• Mashups open faster, line every track up, and play their MIDI parts.\n• With a loop on, clicking after the loop now plays on from where you clicked."
+  "notes": "• New: Live, for Sunday morning. Load the set list as a live set, play every song back to back with its own tracks, click and guide, and pads that carry you between songs.\n• Change the live set on Sunday morning: a different key, arrangement or order, add or drop a song, skip a section, or loop a part until the leader moves on.\n• MIDI Cues: send program changes to lights, lyrics or keyboards at the right moment, and route tracks to the outputs of your audio interface.\n• Remote Control LIVE runs the live set from an iPad or phone; Follow LIVE lets the band see the chart, the section and the next song as it plays.\n• Generated click and guide for any song, and your own notes on a chart.\n• Advanced arrangements: make mute sets on the whole song, and see where the arrangement leaves parts out or plays them again.\n• Everything you have open — set lists, arrangements, mashups and charts — tells you when someone changes it in the library, with an Update button."
 }

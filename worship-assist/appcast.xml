@@ -3,18 +3,19 @@
   <channel>
     <title>Worship Assist</title>
     <item>
-      <title>Version 2.3.0</title>
-      <pubDate>Sun, 22 Nov 2026 19:07:14 GMT</pubDate>
-      <sparkle:version>24</sparkle:version>
-      <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
+      <title>Version 3.0.0</title>
+      <pubDate>Tue, 01 Dec 2026 12:05:25 GMT</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>3.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>• New: advanced arrangements. Put pieces of a song in any order, starting and ending on any beat, with repeats, and hear every join before you save. Arrangement menu → New Advanced Arrangement…
-• Pick an advanced arrangement and it plays right in the song&#x27;s tab. Switch back to the original or a simple arrangement at any time.
-• No more dropouts: arrangement skips, the loop going round, cuts inside a mashup and the change from one song to the next now blend smoothly.
-• The guide calls the right section at every jump, even when the music jumps around, in advanced arrangements and mashups alike.
-• Mashups open faster, line every track up, and play their MIDI parts.
-• With a loop on, clicking after the loop now plays on from where you clicked.</p>]]></description>
-      <enclosure url="https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.dmg" type="application/octet-stream" sparkle:edSignature="rhoPEunKFfOOpLpSl9UHeNaVhLOF+CXYsT40sP4WJ+vSCYzB7DvFtySdi1Ysx5OkxxryqihRbVN0Ji5YiaN5CA==" length="44262153" />
+      <description><![CDATA[<p>• New: Live, for Sunday morning. Load the set list as a live set, play every song back to back with its own tracks, click and guide, and pads that carry you between songs.
+• Change the live set on Sunday morning: a different key, arrangement or order, add or drop a song, skip a section, or loop a part until the leader moves on.
+• MIDI Cues: send program changes to lights, lyrics or keyboards at the right moment, and route tracks to the outputs of your audio interface.
+• Remote Control LIVE runs the live set from an iPad or phone; Follow LIVE lets the band see the chart, the section and the next song as it plays.
+• Generated click and guide for any song, and your own notes on a chart.
+• Advanced arrangements: make mute sets on the whole song, and see where the arrangement leaves parts out or plays them again.
+• Everything you have open — set lists, arrangements, mashups and charts — tells you when someone changes it in the library, with an Update button.</p>]]></description>
+      <enclosure url="https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.dmg" type="application/octet-stream" sparkle:edSignature="FIVJl9L2xWbcbrU9Mj68JWP0aWiaDyDm4JBgRXLQf+j68XUaNsFxRrkKfv5d3eoew+LJB+/ieuOYBB3cuq61Dw==" length="47542637" />
     </item>
   </channel>
 </rss>
