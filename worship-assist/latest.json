@@ -1,16 +1,16 @@
 {
   "page": "https://pmarch502.github.io/good-faith-studio/worship-assist/",
   "macos": {
-    "version": "3.0.0",
+    "version": "3.0.1",
     "url": "https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.dmg"
   },
   "windows": {
-    "version": "3.0.0",
+    "version": "3.0.1",
     "url": "https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist-Setup.exe"
   },
   "android": {
-    "version": "3.0.0",
+    "version": "3.0.1",
     "url": "https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.apk"
   },
-  "notes": "• New: Live, for Sunday morning. Load the set list as a live set, play every song back to back with its own tracks, click and guide, and pads that carry you between songs.\n• Change the live set on Sunday morning: a different key, arrangement or order, add or drop a song, skip a section, or loop a part until the leader moves on.\n• MIDI Cues: send program changes to lights, lyrics or keyboards at the right moment, and route tracks to the outputs of your audio interface.\n• Remote Control LIVE runs the live set from an iPad or phone; Follow LIVE lets the band see the chart, the section and the next song as it plays.\n• Generated click and guide for any song, and your own notes on a chart.\n• Advanced arrangements: make mute sets on the whole song, and see where the arrangement leaves parts out or plays them again.\n• Everything you have open — set lists, arrangements, mashups and charts — tells you when someone changes it in the library, with an Update button."
+  "notes": "• Your notes on a chart go exactly where you tap — on a word or on a chord — and a chord that lasts several bars takes a note on each bar.\n• Notes written on another device show when the chart is put up, and saving a note never loses one written somewhere else.\n• Live: tap a section to go there when the current one ends; press and hold a section, then Now, to go there on the band's 1 — ahead or behind.\n• You…: your name, the tracks a song opens with for you, and your tap timing, together in the ? menu.\n• Transpose Chart… moves a whole chart into any key.\n• Steadier on a slow or dropped connection: quicker answers, uploads with a percentage and Cancel, and Live opening from the device when the library is slow.\n• Many smaller fixes, and Send error log in the ? menu if something goes wrong."
 }
