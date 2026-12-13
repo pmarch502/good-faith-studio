@@ -3,19 +3,19 @@
   <channel>
     <title>Worship Assist</title>
     <item>
-      <title>Version 3.0.1</title>
-      <pubDate>Sun, 06 Dec 2026 22:49:06 GMT</pubDate>
-      <sparkle:version>47</sparkle:version>
-      <sparkle:shortVersionString>3.0.1</sparkle:shortVersionString>
+      <title>Version 3.1.0</title>
+      <pubDate>Sun, 13 Dec 2026 19:42:50 GMT</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>3.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>• Your notes on a chart go exactly where you tap — on a word or on a chord — and a chord that lasts several bars takes a note on each bar.
-• Notes written on another device show when the chart is put up, and saving a note never loses one written somewhere else.
-• Live: tap a section to go there when the current one ends; press and hold a section, then Now, to go there on the band&#x27;s 1 — ahead or behind.
-• You…: your name, the tracks a song opens with for you, and your tap timing, together in the ? menu.
-• Transpose Chart… moves a whole chart into any key.
-• Steadier on a slow or dropped connection: quicker answers, uploads with a percentage and Cancel, and Live opening from the device when the library is slow.
-• Many smaller fixes, and Send error log in the ? menu if something goes wrong.</p>]]></description>
-      <enclosure url="https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.dmg" type="application/octet-stream" sparkle:edSignature="+KnjfFEk61tsi6g7U304Ji2DpCjBEaicbfqKNlHq0C81jj+pFJ1YUiVmNVylKz2d/9wOADzHY4uM7z+D3zO7CA==" length="47819824" />
+      <description><![CDATA[<p>• The chart in the player reads the way you like — Chords, Scale Degrees, Lyrics Only or Nashville Number — in any key, from one Options button.
+• Bass only: each chord shows just the note a bass player needs, and it stays on for you.
+• Keep more than one set of notes on a song (EG, AG and vocals, bass), give someone a copy with Share with…, or take a copy of theirs with Copy from….
+• Speed trainer: loop a hard passage slow and let it come up a little faster each time round, until it&#x27;s at full speed.
+• Live: use a foot pedal — set each pedal to Start, Stop, Next, Back, Click Only and more.
+• Song history: every song played in Live, by day or by song, in the ? menu.
+• Smaller fixes, including Live&#x27;s playhead staying in step with the music on every song in the set.</p>]]></description>
+      <enclosure url="https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.dmg" type="application/octet-stream" sparkle:edSignature="dtlgON+o7WYeE6oGRlmbqMROGH4V+UQC5woFvQnCOvc30NioqPNamdSdmWmxCnN38oF0SR0IY2h3s+67GuDfBA==" length="48125688" />
     </item>
   </channel>
 </rss>
