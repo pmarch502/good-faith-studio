@@ -3,19 +3,19 @@
   <channel>
     <title>Worship Assist</title>
     <item>
-      <title>Version 3.1.0</title>
-      <pubDate>Sun, 13 Dec 2026 19:42:50 GMT</pubDate>
-      <sparkle:version>48</sparkle:version>
-      <sparkle:shortVersionString>3.1.0</sparkle:shortVersionString>
+      <title>Version 3.1.1</title>
+      <pubDate>Mon, 21 Dec 2026 04:04:11 GMT</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>3.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>• The chart in the player reads the way you like — Chords, Scale Degrees, Lyrics Only or Nashville Number — in any key, from one Options button.
-• Bass only: each chord shows just the note a bass player needs, and it stays on for you.
-• Keep more than one set of notes on a song (EG, AG and vocals, bass), give someone a copy with Share with…, or take a copy of theirs with Copy from….
-• Speed trainer: loop a hard passage slow and let it come up a little faster each time round, until it&#x27;s at full speed.
-• Live: use a foot pedal — set each pedal to Start, Stop, Next, Back, Click Only and more.
-• Song history: every song played in Live, by day or by song, in the ? menu.
-• Smaller fixes, including Live&#x27;s playhead staying in step with the music on every song in the set.</p>]]></description>
-      <enclosure url="https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.dmg" type="application/octet-stream" sparkle:edSignature="dtlgON+o7WYeE6oGRlmbqMROGH4V+UQC5woFvQnCOvc30NioqPNamdSdmWmxCnN38oF0SR0IY2h3s+67GuDfBA==" length="48125688" />
+      <description><![CDATA[<p>• Pick a mute set and the tracks it uses open by themselves, so you can see and hear the parts someone left out.
+• Charts print bigger again, and the chart editor tells you when a chart will print small and takes you to the line that&#x27;s too long.
+• Mashup charts: choose a key (handy with a capo), and see when one of the songs&#x27; charts has changed.
+• Mashups and advanced arrangements work more like a single song: loop a section, select and delete a track, invert mutes, keys that follow the playhead, and MIDI Cues.
+• Rename set lists, mashups, arrangements and mute sets. Live sets keep up when a song is renamed or a set list is deleted.
+• Follow LIVE: a chart fixed during the service reaches the band, with an Update button.
+• Smaller fixes, including charts made on Windows and a search box in Manage library songs.</p>]]></description>
+      <enclosure url="https://f005.backblazeb2.com/file/WorshipAssistDownload/Worship-Assist.dmg" type="application/octet-stream" sparkle:edSignature="K6x0hkIlXsY8ZiQHBlIxTfsuIlKLyV6wVJZ+bUbPLNE6ZpTloJyZ/pNTzsbP/vzr5boVliYm4KxRLWdKLelyAw==" length="48422750" />
     </item>
   </channel>
 </rss>
